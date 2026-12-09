@@ -33,7 +33,7 @@ claude
 
 > CLAUDE.md 읽고, add-feature 스킬 순서대로 할 일에 「중요」 표시 기능을 추가해 줘.
 
-단계별 사용법은 **[GUIDE.md](GUIDE.md)** 를 보세요.
+단계별 사용법은 **[GUIDE.md](GUIDE.md)**, 토큰 아끼는 방법은 **[docs/TOKEN_SAVING.md](docs/TOKEN_SAVING.md)** 를 보세요.
 
 ---
 
@@ -42,6 +42,8 @@ claude
 ```
 CLAUDE.md                     프로젝트 규칙 (답변 형식·커밋·금지·확인 방법)
 GUIDE.md                      단계별 사용 안내
+docs/
+  TOKEN_SAVING.md             토큰 아끼는 방법 10가지
 .claude/
   settings.json               권한 기본값 (아래 「권한 설정 근거」)
   agents/
